@@ -1,0 +1,13 @@
+streamlit>=1.40.0
+firebase-admin>=6.5.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+groq>=0.11.0
+pypdf>=4.2.0
+numpy>=1.26.0
+faiss-cpu>=1.8.0
+sentence-transformers>=3.0.0
+pytest>=8.0.0
+# Tip: sentence-transformers pulls in PyTorch (large). If the Streamlit Cloud build is slow or
+# runs out of space, add this as the FIRST line to use the smaller CPU-only wheels:
+# --extra-index-url https://download.pytorch.org/whl/cpu

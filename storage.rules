@@ -1,0 +1,9 @@
+rules_version = '2';
+// Files are read/written only by the server. Users get short-lived signed URLs after an ownership check.
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,10 @@
+rules_version = '2';
+// ApplyWise AI: all data access goes through the server (Firebase Admin SDK, which bypasses rules).
+// Deny every direct client read/write.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,22 @@
+# Secrets - NEVER commit
+.streamlit/secrets.toml
+.env
+.env.*
+*service-account*.json
+*firebase-adminsdk*.json
+*serviceAccount*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# Local artifacts
+*.faiss
+*.index
+.DS_Store
+.idea/
+.vscode/
